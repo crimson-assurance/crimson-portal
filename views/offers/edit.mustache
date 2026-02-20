@@ -92,7 +92,9 @@
                 <div class="form-group">
                   <label for="vehicleData.identificationNumber" class="control-label">Fahrgestell-Nr.</label>
                   <div class="fields">
-                    <input type="text" id="vehicleData.identificationNumber" name="vehicleData.identificationNumber" class="form-control" value="{{ offer.vehicleData.identificationNumber }}" data-dependent="true" data-depends-on="#vehicleData.manufacturerNo" data-error-msg="Hersteller-Nr. wurde geändert. Das Feld 'Fahrgestell-Nr.' wird zurückgesetzt.">
+                    <crimson-dependent-input depends-on="#vehicleData.manufacturerNo" error-msg="Hersteller-Nr. wurde geändert. Das Feld 'Fahrgestell-Nr.' wird zurückgesetzt.">
+                      <input type="text" id="vehicleData.identificationNumber" name="vehicleData.identificationNumber" class="form-control" value="{{ offer.vehicleData.identificationNumber }}">
+                    </crimson-dependent-input>
                   </div>
                 </div>
               </fieldset>

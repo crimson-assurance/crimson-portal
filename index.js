@@ -1,5 +1,4 @@
 const express = require('express')
-const bodyParser = require('body-parser')
 const app = express()
 const searchController = require('./lib/controllers/search')
 const helpController = require('./lib/controllers/help')
@@ -27,7 +26,8 @@ app.use(require('./lib/render_without_layout'))
 
 app.use(compression())
 
-app.use(bodyParser.urlencoded({ extended: false }))
+app.use(express.urlencoded({ extended: false }))
+app.use(express.json())
 
 // If the page is embedded, provide that info to the templates
 app.use((req, res, next) => {

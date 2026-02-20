@@ -1,6 +1,7 @@
 <div class="customer-card-wrapper">
     <div class="container">
-        <article data-accordion="active" class="customer-card h-card accordion">
+        <crimson-accordion>
+        <article class="customer-card h-card accordion">
             <div class="accordion-title">
                 <div class="customer-card-name">
                     <a href="{{ partner._links.self.href }}" class="customer-card-name-link" data-pjax="active">
@@ -48,5 +49,6 @@
                 </div>
             </div>
         </article>
+        </crimson-accordion>
     </div>
 </div>

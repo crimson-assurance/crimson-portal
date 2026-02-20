@@ -1,8 +1,0 @@
-extends: standard
-env:
-    es6: true
-parserOptions:
-    sourceType: module
-rules:
-    no-var:
-    - 2

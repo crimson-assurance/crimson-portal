@@ -1,18 +1,24 @@
 <ul class="customer-card-portfolio">
   <li class="customer-card-portfolio-item">
-    <a href="{{ partner._links.offers.href }}" class="customer-card-portfolio-item-link preview" data-preview="enabled" data-preview-title="Angebote" data-preview-selector="table.portfolio-overview" data-preview-error-msg="Angebote nicht abrufbar!" data-preview-window>
-      Angebote <span class="customer-card-portfolio-item-quantity"></span>
-    </a>
+    <crimson-preview title="Angebote" selector="table.portfolio-overview" error-msg="Angebote nicht abrufbar!">
+      <a href="{{ partner._links.offers.href }}" class="customer-card-portfolio-item-link preview">
+        Angebote <span class="customer-card-portfolio-item-quantity"></span>
+      </a>
+    </crimson-preview>
   </li>
   <li class="customer-card-portfolio-item">
-    <a href="{{ partner._links.proposals.href }}" class="customer-card-portfolio-item-link preview" data-preview="enabled" data-preview-title="Anträge" data-preview-selector="table.portfolio-overview" data-preview-error-msg="Anträge nicht abrufbar!" data-preview-window>
-      Anträge <span class="customer-card-portfolio-item-quantity"></span>
-    </a>
+    <crimson-preview title="Anträge" selector="table.portfolio-overview" error-msg="Anträge nicht abrufbar!">
+      <a href="{{ partner._links.proposals.href }}" class="customer-card-portfolio-item-link preview">
+        Anträge <span class="customer-card-portfolio-item-quantity"></span>
+      </a>
+    </crimson-preview>
   </li>
   <li class="customer-card-portfolio-item">
-    <a href="{{ partner._links.contracts.href }}" class="customer-card-portfolio-item-link preview" data-preview="enabled" data-preview-title="Verträge" data-preview-selector="table.portfolio-overview" data-preview-error-msg="Verträge nicht abrufbar!" data-preview-window>
-      Verträge <span class="customer-card-portfolio-item-quantity"></span>
-    </a>
+    <crimson-preview title="Verträge" selector="table.portfolio-overview" error-msg="Verträge nicht abrufbar!">
+      <a href="{{ partner._links.contracts.href }}" class="customer-card-portfolio-item-link preview">
+        Verträge <span class="customer-card-portfolio-item-quantity"></span>
+      </a>
+    </crimson-preview>
   </li>
   <li class="customer-card-portfolio-item">
     <a href="#" class="customer-card-portfolio-item-link collection-preview"

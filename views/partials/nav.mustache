@@ -24,9 +24,6 @@
                         Kunde öffnen
                     </a>
                 </li>
-                <li>
-                  <div id="google_translate_element"></div>
-                </li>
             </ul>
 
             <ul class="nav navbar-nav navbar-right">
@@ -41,9 +38,11 @@
                     </form>
                 </li>
                 <li>
-                    <a href="{{ postbox_url }}/m50000/messages" class="preview" data-preview="enabled" data-preview-title="Benachrichtigungen" data-preview-selector="table.messages-overview" data-preview-error-msg="Briefkasten zurzeit nicht erreichbar!" data-preview-count="tbody>tr" data-preview-window>
-                        <span class="topbar-notifications icon-mail-2-filled icon-lg"></span>
-                    </a>
+                    <crimson-preview title="Benachrichtigungen" selector="table.messages-overview" error-msg="Briefkasten zurzeit nicht erreichbar!" count="tbody>tr">
+                      <a href="{{ postbox_url }}/m50000/messages" class="preview">
+                          <span class="topbar-notifications icon-mail-2-filled icon-lg"></span>
+                      </a>
+                    </crimson-preview>
                 </li>
                 <li class="dropdown">
                     <a href="#" class="dropdown-toggle topbar-user-link" data-toggle="dropdown">
