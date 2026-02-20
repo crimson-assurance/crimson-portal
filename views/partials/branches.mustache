@@ -1,11 +1,12 @@
 <div class="branch-selector-fullwidth-wrapper">
-  <div class="container accordion">
-    <div class="branch-selector-toggle accordion-title">
+  <div class="container">
+    <crimson-accordion collapsed>
+    <div class="accordion-title">
       <button type="button" class="branch-selector-toggle-button">
         Spartenauswahl
       </button>
     </div>
-    <ul class="branch-selector">
+    <ul class="branch-selector accordion-content">
       {{# branches }}
       <li class="branch-selector-item">
         <a href="{{ partner._links.self.href }}/branches/{{ classname }}" data-pjax="active" class="branch-selector-item-link">
@@ -18,5 +19,6 @@
       </li>
       {{/ branches }}
     </ul>
+    </crimson-accordion>
   </div>
 </div>
